@@ -93,7 +93,7 @@ iGaming · Traveltech
 - Centralized packages and images in Nexus, with one Docker group endpoint and no direct external access. Added SAST, GitGuardian and Trivy checks to block vulnerable releases.
 - Owned on-call incident response and documented recovery and preventive actions. Integrated kagent and Mattermost for AI-assisted engineering, managing agents and platform configuration through IaC and GitOps.
 
-Client project: [Red Rose Traveltech](https://red-rose.tech/)
+Projects: [Dats.Games](https://dats.games/) · [Red Rose Traveltech](https://red-rose.tech/) / [Mixvel](https://mixvel.com/en)
 
 ### [Sber Insurance](https://sberbankins.ru/) — Head of DevOps
 

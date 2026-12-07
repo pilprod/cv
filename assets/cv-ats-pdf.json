@@ -2,12 +2,12 @@
   "file": "assets/Ilya Papou CV (ATS) — DevOps & SRE.pdf",
   "title": "Ilya Papou CV (ATS) — DevOps & SRE",
   "pages": 3,
-  "bytes": 253439,
-  "sha256": "05cf2761b52f203225d53e7e68a14d21d4d0741a8b416b9e5b1bc554a65158bb",
+  "bytes": 260825,
+  "sha256": "f351740cec307ae269635dc49e89937ab225708b3df1902d24cc4f80926642b3",
   "tagged": true,
   "sources": {
     "assets/fonts/ibm-plex-sans.ttf": "3b031aa4216174205bd8471f88a49b91f093169e9e87bd5262242bc5967fe2e3",
-    "ats.css": "817e5e476f132936763b76751b24811be091a982b5d1b7bc6bf56bda078920de",
-    "ats.html": "e38cceb5085c6f066bb103390aa0ec91907550dd51036588c40f0cf6ce4f88ec"
+    "ats.css": "3781b0b449b8955943383c415a2ce2547d98f25335141ad1e56c9ddd788e35cd",
+    "ats.html": "8871d79d63e938c26736320fcc0b44977ce3dff39d7e1b470b0696def3a3142c"
   }
 }

@@ -68,7 +68,8 @@ h3 { font-size: 17px; line-height: 1.25; }
 .job-meta, .project-meta, .job-domain { margin-top: 2px; }
 .achievements { padding-left: 20px; margin-top: 8px; }
 .achievements li + li { margin-top: 5px; }
-.job-client { margin-top: 4px; }
+.job-client { margin-top: 4px; color: var(--ats-muted); font-size: 0.85em; }
+.job-client a { color: inherit; text-decoration: underline; text-underline-offset: 0.15em; }
 .project-summary { margin-top: 8px; }
 .project-links { list-style: none; padding: 0; margin-top: 8px; }
 .project-links li + li { margin-top: 2px; }

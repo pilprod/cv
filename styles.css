@@ -710,7 +710,14 @@ h3 {
 
 .job-client {
   margin: 4px 0 0;
-  font-size: 0.92em;
+  color: var(--muted);
+  font-size: 0.85em;
+}
+
+.job-client a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 
 .job-title-line {

@@ -79,7 +79,7 @@ SOURCE_DIGESTS = {
     "sidebar/domains": "60bbd8164ff096e86e7320bc54b3904de1650bd22377b718d15e70e1c4156843",
     # September 5: restore the existing Figma domains and user-confirmed Sber Hybrid.
     "job/High-5-Games": "bf6d5439623a5b124607c2ff2912ec2b2998573a3fdcadec1d5656e61d6efb7f",
-    "job/Dats.Team": "14f45eecaa2abb01552d71c2f860ececccaba25476328eeb1cb05b5b78d7fe14",
+    "job/Dats.Team": "a02f209ca1df751c35779a26634fc398ee596e9de1a53a24946c8b1c00ec8a40",
     "job/Sberbank": "c6b2416d82990fd83536c1e7f2a7301d272a0aad787a1f8ec81a5f5c0a17288a",
     "job/I-Teco": "6fc6d81e5b9d51052b0732c3ce22c5071f3eb7a9762b00d653d6b087a76a30b3",
     # User-requested heading: Flant & Freelance.
@@ -101,7 +101,7 @@ SOURCE_DIGESTS = {
 }
 SOURCE_LINKS = {
     "https://leafcoin.org",
-    "https://high5games.com", "https://dats.team", "https://red-rose.tech", "https://sberbankins.ru",
+    "https://high5games.com", "https://dats.team", "https://red-rose.tech", "https://dats.games", "https://mixvel.com/en", "https://sberbankins.ru",
     "https://flant.ru",
     "https://papou.work",
     "https://wa.me/papou.work", "https://t.me/pilprod",
