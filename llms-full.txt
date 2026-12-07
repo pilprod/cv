@@ -49,7 +49,7 @@ iGaming
 
 ## Professional Experience
 
-### High 5 Games
+### [High 5 Games](https://high5games.com/)
 
 SRE & Cloud Platform Engineer
 
@@ -59,13 +59,13 @@ iGaming
 
 Support Google Cloud infrastructure and release processes. Evaluate opportunities for security improvements and AI-assisted automation.
 
-### Red Rose Traveltech
+### [Dats.Team](https://dats.team/)
 
 Senior SRE & Platform Engineer
 
 Mar 2025 — Sep 2026 · Contract · Remote
 
-Aviation & travel
+iGaming · Traveltech
 
 - Built and operated a unified bare-metal RKE2 Kubernetes platform for microservices, ML workloads and shared services. Used Terragrunt for infrastructure management.
 - Established platform-wide Argo CD GitOps delivery with GitLab CI/CD and shared Helm charts for one-click deployment and configuration. Standardized ML service deployments and migrated them between platforms without downtime.
@@ -73,6 +73,8 @@ Aviation & travel
 - Encrypted etcd, managed service accounts and centralized certificates with Vault. Prepared deployments to run without repository-stored credentials. Implemented mTLS, including Kafka and Redis client connections.
 - Centralized packages and images in Nexus, with one Docker group endpoint and no direct external access. Added SAST, GitGuardian and Trivy checks to block vulnerable releases.
 - Owned on-call incident response and documented recovery and preventive actions. Integrated kagent and Mattermost for AI-assisted engineering, managing agents and platform configuration through IaC and GitOps.
+
+Client project: [Red Rose Traveltech](https://red-rose.tech/)
 
 ### Sber Insurance
 

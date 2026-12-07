@@ -24,7 +24,7 @@ These are reading preferences for systems that support this guide, not a guarant
 - [Structured portfolio graph](https://papou.work/portfolio.jsonld): Separate Person, CreativeWork, SoftwareSourceCode and ImageObject identities, with explicit project/repository/photo relationships. LinkedIn section links are not individual public project permalinks.
 - [Full CV](https://papou.work/): Profile, contact details, spoken languages, professional experience, technical skills and personal projects.
 - [Download CV as PDF](https://papou.work/assets/Ilya%20Papou%20CV%20%E2%80%94%20DevOps%20%26%20SRE.pdf?v=20260928-clean-layout): The same CV in a fixed two-page A4 layout, with a high-resolution portrait and clickable contact, repository and project portfolio links, under 1 MB.
-- [Professional experience](https://papou.work/#experience): High 5 Games, Red Rose Traveltech, Sber Insurance, Public Sector, Flant and an earlier telecommunications internship.
+- [Professional experience](https://papou.work/#experience): High 5 Games, Dats.Team, Sber Insurance, Public Sector, Flant and an earlier telecommunications internship.
 - [Agent Orchestration Infrastructure](https://papou.work/#projects): Personal R&D in agent infrastructure, orchestration and release workflows.
 - [Technical skills](https://papou.work/#technologies): Platform and delivery, cloud infrastructure, software engineering, security and reliability, ML and data infrastructure, and agent infrastructure.
 - [Home Aeroponics & IoT automation](https://papou.work/#home-aeroponics): Home growing automation, climate control and monitoring.
@@ -72,7 +72,7 @@ These are reading preferences for systems that support this guide, not a guarant
 
 ## Professional experience
 
-### High 5 Games — SRE & Cloud Platform Engineer
+### [High 5 Games](https://high5games.com/) — SRE & Cloud Platform Engineer
 
 Oct 2026 — Present · Contract · Remote
 
@@ -80,11 +80,11 @@ iGaming
 
 Support Google Cloud infrastructure and release processes. Evaluate opportunities for security improvements and AI-assisted automation.
 
-### [Red Rose Traveltech](https://red-rose.tech/) — Senior SRE & Platform Engineer
+### [Dats.Team](https://dats.team/) — Senior SRE & Platform Engineer
 
 Mar 2025 — Sep 2026 · Contract · Remote
 
-Aviation & travel
+iGaming · Traveltech
 
 - Built and operated a unified bare-metal RKE2 Kubernetes platform for microservices, ML workloads and shared services. Used Terragrunt for infrastructure management.
 - Established platform-wide Argo CD GitOps delivery with GitLab CI/CD and shared Helm charts for one-click deployment and configuration. Standardized ML service deployments and migrated them between platforms without downtime.
@@ -92,6 +92,8 @@ Aviation & travel
 - Encrypted etcd, managed service accounts and centralized certificates with Vault. Prepared deployments to run without repository-stored credentials. Implemented mTLS, including Kafka and Redis client connections.
 - Centralized packages and images in Nexus, with one Docker group endpoint and no direct external access. Added SAST, GitGuardian and Trivy checks to block vulnerable releases.
 - Owned on-call incident response and documented recovery and preventive actions. Integrated kagent and Mattermost for AI-assisted engineering, managing agents and platform configuration through IaC and GitOps.
+
+Client project: [Red Rose Traveltech](https://red-rose.tech/)
 
 ### [Sber Insurance](https://sberbankins.ru/) — Head of DevOps
 

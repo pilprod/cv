@@ -2,10 +2,10 @@
   "file": "assets/Ilya Papou CV — DevOps & SRE.pdf",
   "title": "Ilya Papou CV — DevOps & SRE",
   "pages": 2,
-  "bytes": 504336,
-  "sha256": "0bedba341034d7395dc8e1ea48892dfeafe104e7d99d60384e5994718d2be68e",
+  "bytes": 505603,
+  "sha256": "44487ccbc8997e66457e9caca782c0794a9eeb8548ea39a8062218a17b88ba52",
   "sources": {
-    "assets/cv-ats-pdf.json": "e3e5936706c12aae9b21aaa8ccb76fe5d3ad2e8e6c78571dc3322b552376f183",
+    "assets/cv-ats-pdf.json": "83df8b886d87dbf4e40199d051c43013400431848a9ca9b3d1637aa26df0e4f3",
     "assets/favicon.svg": "7a56f8292c7fdb03679e99281135e0fbb1b191b49d0fd60cd2ee0b69878fb2ae",
     "assets/fonts/OFL.txt": "d741e57d5f865e294df801f96b7b5161a88b211df65887e4358d271c9fc5fb4f",
     "assets/fonts/ibm-plex-mono-medium.ttf": "a9b4c49bb299e05b5f6c481e7fb5e78943d2793249a0c8874ab574a2d1ea6755",
@@ -22,7 +22,7 @@
     "assets/research-motif.svg": "6ba726c7e11a8c64c7be35e938b880df7563da6f23043ebcab650518a3ffccf0",
     "assets/social/cv-preview-20260906.jpg": "65becfd41f14750bc094b9bab179f4240771aa8a88d61c7c3277feedbf095ba0",
     "assets/topology-motif.svg": "b6e9dbc49345b7be16e040050ca7bc75ae55e6f5d7b957ccd6c38249fc204ccd",
-    "index.html": "60cef42e47db0e3cabc6f03210f9cc7425539ee0bee40daa4e9448b434abb5fd",
-    "styles.css": "b6903bf60ce4adf94e44a71c3a07326b97fdcda2f52a6bf594a248734c385447"
+    "index.html": "37d4b6966cf8bb4d5457d1f0a5455185d97ef3ba947f5525634419696acc04d2",
+    "styles.css": "bd3f4f6f5fb514423c447101b4031a9dda90b07c7c7d9b59fac55bd854dd8c3d"
   }
 }
