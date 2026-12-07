@@ -704,6 +704,10 @@ h3 {
   margin-bottom: 10px;
 }
 
+.job-summary {
+  margin: 0;
+}
+
 .job-title-line {
   display: grid;
   grid-template-columns: minmax(0, 1fr) fit-content(42%);
@@ -1896,7 +1900,7 @@ h3 {
     padding: 36px 20px;
     color: #263746;
     font-size: 9.2px;
-    line-height: 14px;
+    line-height: 13px;
   }
 
   .sidebar-section + .sidebar-section,
@@ -1994,14 +1998,14 @@ h3 {
   }
 
   .job + .job {
-    margin-top: 4px;
-    padding-top: 4px;
+    margin-top: 3px;
+    padding-top: 3px;
   }
 
   .job-header {
     display: grid;
-    row-gap: 3px;
-    margin-bottom: 4px;
+    row-gap: 2px;
+    margin-bottom: 3px;
   }
 
   .job-title-line {

@@ -49,6 +49,16 @@ iGaming
 
 ## Professional Experience
 
+### High 5 Games
+
+SRE & Cloud Platform Engineer
+
+Oct 2026 — Present · Contract · Remote
+
+iGaming
+
+Support Google Cloud infrastructure and release processes. Evaluate opportunities for security improvements and AI-assisted automation.
+
 ### Red Rose Traveltech
 
 Senior SRE & Platform Engineer

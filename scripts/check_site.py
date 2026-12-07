@@ -52,7 +52,7 @@ SOURCE_TECHNOLOGIES = {
 SOURCE_PARTS = {
     "identity": ("identity",),
     "sidebar": ("sidebar/contact", "sidebar/languages", "sidebar/strengths", "sidebar/environments", "sidebar/domains"),
-    "job": ("job/Sirena-Travel", "job/Sberbank", "job/I-Teco", "job/Freelance-Flant", "job/MTS"),
+    "job": ("job/High-5-Games", "job/Sirena-Travel", "job/Sberbank", "job/I-Teco", "job/Freelance-Flant", "job/MTS"),
     "page-intro": ("page-intro",),
     "project": ("project/YourOwn.Chat", "project/Home Aeroponics", "project/Zero-Trust Mesh"),
 }
@@ -78,6 +78,7 @@ SOURCE_DIGESTS = {
     # October 5: user requested separate Public Sector and iGaming rows, in that order.
     "sidebar/domains": "60bbd8164ff096e86e7320bc54b3904de1650bd22377b718d15e70e1c4156843",
     # September 5: restore the existing Figma domains and user-confirmed Sber Hybrid.
+    "job/High-5-Games": "bf6d5439623a5b124607c2ff2912ec2b2998573a3fdcadec1d5656e61d6efb7f",
     "job/Sirena-Travel": "34204d4cf9b716ca9abe155cd683c2feb4c8f6b05bede9344e9032aef18d2d30",
     "job/Sberbank": "c6b2416d82990fd83536c1e7f2a7301d272a0aad787a1f8ec81a5f5c0a17288a",
     "job/I-Teco": "6fc6d81e5b9d51052b0732c3ce22c5071f3eb7a9762b00d653d6b087a76a30b3",
@@ -151,14 +152,14 @@ def check_source_content(page):
         assert metadata in item, "Project dates or personal R&D status changed"
     assert "8 years in IT · 5+ in DevOps & SRE" in page.source_content["identity"][0], "Preserve the requested experience headline"
     assert len(page.cv_content["achievement"]) == 37, "Expected 21 professional and 16 personal-project achievements"
-    domains = ("Aviation & travel", "Finance & insurance", "Public sector",
+    domains = ("iGaming", "Aviation & travel", "Finance & insurance", "Public sector",
                "Cross-industry IT consulting", "Earlier experience")
-    assert len(page.source_content["job"]) == len(domains), "Expected five professional experiences"
+    assert len(page.source_content["job"]) == len(domains), "Expected six professional experiences"
     for item, domain in zip(page.source_content["job"], domains):
         assert "Domain:" not in item and domain in item, "Missing experience domain or unwanted Domain prefix"
-    for item, company in zip(page.source_content["job"], ("Red Rose Traveltech", "Sber Insurance", "Public Sector", "Flant", "Telecommunications company")):
+    for item, company in zip(page.source_content["job"], ("High 5 Games", "Red Rose Traveltech", "Sber Insurance", "Public Sector", "Flant", "Telecommunications company")):
         assert company in item, "Company differs from the LinkedIn names reviewed September 28"
-    assert "Full-time · Hybrid" in page.source_content["job"][1], "Sber's work arrangement must be Hybrid"
+    assert "Full-time · Hybrid" in page.source_content["job"][2], "Sber's work arrangement must be Hybrid"
     for kind, labels in SOURCE_PARTS.items():
         items = page.source_content[kind]
         assert len(items) == len(labels), f"Missing or extra {kind} source sections"
